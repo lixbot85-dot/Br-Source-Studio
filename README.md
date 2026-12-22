@@ -5,6 +5,7 @@
 Usando Roblox Studio sem conexão
 
 Basicamente você simplifica a modificação do Roblox Studio para rodar no modo offline.
+Também é meu primeiro aplicativo em Rust então é por isso que é uma porcaria.
 
 # Como baixar e como usar (para uso)
 
@@ -44,8 +45,15 @@ Sim, desde que você obedeça a licença que inseri.
 <details>
 <summary>Por que Roblox Studio?</summary></summary>
 
-O motivo de ser o Roblox Studio é por que achei interessante o Roblox Studio rodar em Offline, então eu criei isso para
+O motivo de ser o Roblox Studio é por que achei interessante o Roblox Studio rodar sem internet, então eu criei isso para
 facilitar o uso e suporte para várias versões rodarem.
+
+</details>
+
+<details>
+<summary>Minha versão de 2018 não é patchada!</summary></summary>
+
+Não é suportado esse tipo de versão desde que não tenha WebView2Loader.dll
 
 </details>
 

@@ -32,7 +32,8 @@ Um projeto para fazer o Roblox Studio rodar no modo Offline.
 <details>
 <summary>É segura para colocar meu Cookie?</summary></summary>
 
-é de código aberto e você pode confiar desde que baixe dessa fonte.
+O SourceStudio é um projeto de código aberto, permitindo que seu código seja inspecionado. Porém, isso não garante segurança absoluta...
+O cookie é uma informação sensível, nunca compartilhe o arquivo cookie.txt, não publique seu conteúdo ou envie-o para outras pessoas.
 
 </details>
 

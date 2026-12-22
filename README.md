@@ -1,6 +1,7 @@
 # Br-Source-Studio
 
 **ESTADO: 12% terminado**
+**LÍNGUAGEM: RUST**
 
 Usando Roblox Studio sem conexão
 
